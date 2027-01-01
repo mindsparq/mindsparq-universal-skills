@@ -1,5 +1,5 @@
 {
-  "version": "1.0.0",
+  "version": "2.0.0",
   "repo_url": "https://github.com/mindsparq/mindsparq-universal-skills.git",
   "branch": "main",
   "ingest_mode": "auto-on-pass",

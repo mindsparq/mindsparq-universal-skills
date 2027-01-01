@@ -1,0 +1,92 @@
+{
+  "schema_version": "2.0.0",
+  "system": "UNIVERSAL SPARQ AI",
+  "evaluation_criteria": [
+    "official_support",
+    "current_stable_version",
+    "performance",
+    "compatibility",
+    "security",
+    "licensing",
+    "cost_and_open_source_priority",
+    "community_and_ecosystem",
+    "documentation_quality",
+    "scalability",
+    "platform_availability"
+  ],
+  "selection_policy": "Always compare at least 2 viable alternatives against the evaluation_criteria. Prefer open-source and cost-effective options when technically appropriate. Never invent APIs, SDKs, or capabilities; verify against official documentation.",
+  "domains": {
+    "coding_ides": {
+      "primary": ["VS Code", "Google Antigravity", "OpenCode", "GitHub"],
+      "alternatives": ["Claude Code", "Cursor", "OpenAI Codex CLI", "Windsurf", "Gemini CLI"]
+    },
+    "web_frontend_fullstack": {
+      "primary": ["React", "Next.js", "Vite", "TypeScript", "Tailwind CSS"],
+      "alternatives": ["Astro", "SvelteKit", "Vue / Nuxt", "Remix / React Router"]
+    },
+    "mobile": {
+      "primary": ["Flutter", "React Native (Expo)", "Kotlin / Jetpack Compose", "Swift / SwiftUI"],
+      "alternatives": ["Capacitor", "Kotlin Multiplatform"]
+    },
+    "desktop": {
+      "primary": ["Tauri (Rust)", "Electron"],
+      "alternatives": ["Flutter Desktop", "Qt", ".NET MAUI"]
+    },
+    "backend_apis": {
+      "primary": ["Node.js (ESM)", "Python (FastAPI)", "Go", "Rust (Axum)"],
+      "alternatives": ["Cloudflare Workers (Hono)", "NestJS", "Django"]
+    },
+    "3d_games": {
+      "primary": ["Unreal Engine 5", "Unity 6 LTS (URP)", "Godot 4.x"],
+      "alternatives": ["O3DE", "MonoGame", "Three.js / WebGPU", "Box3D"]
+    },
+    "2d_games": {
+      "primary": ["Godot 4.x", "Unity 2D", "Aseprite", "LDtk", "Tiled"],
+      "alternatives": ["Krita", "Spine 2D", "DragonBones", "Phaser", "MonoGame"]
+    },
+    "3d_modeling_sculpting": {
+      "primary": ["Blender 4+", "ZBrush", "Substance 3D Painter"],
+      "alternatives": ["Maya", "3ds Max", "Gaea", "SpeedTree", "Quixel Megascans"]
+    },
+    "animation_vfx_cinematics": {
+      "primary": ["Blender", "Houdini", "Maya", "DaVinci Resolve"],
+      "alternatives": ["Cinema 4D", "Marvelous Designer", "After Effects", "Nuke"]
+    },
+    "ui_ux_prototyping": {
+      "primary": ["Figma", "Framer", "Rive", "Lottie"],
+      "alternatives": ["Penpot (Open-Source)", "Spline 3D", "Canva"]
+    },
+    "graphic_brand_design": {
+      "primary": ["Figma", "Affinity Suite", "Inkscape", "Canva"],
+      "alternatives": ["Adobe Creative Cloud (Illustrator, Photoshop, InDesign)"]
+    },
+    "database_storage": {
+      "primary": ["Supabase (PostgreSQL + pgvector)", "PostgreSQL", "SQLite (FTS5)", "Redis"],
+      "alternatives": ["Cloudflare D1/R2", "Firebase Firestore", "Neon Postgres", "Prisma / Drizzle"]
+    },
+    "cloud_devops": {
+      "primary": ["Cloudflare", "Vercel", "GitHub Actions", "Docker"],
+      "alternatives": ["AWS", "Google Cloud", "Railway", "Terraform", "Kubernetes"]
+    },
+    "research_analytics": {
+      "primary": ["Google Scholar", "Zotero", "SPSS", "SmartPLS", "Python (pandas/statsmodels)"],
+      "alternatives": ["R / RStudio", "Excel", "Power BI", "PubMed / arXiv / OpenAlex"]
+    },
+    "business_ops": {
+      "primary": ["Notion", "Excel / Google Sheets", "Power BI"],
+      "alternatives": ["Linear", "Obsidian", "Metabase", "Odoo"]
+    },
+    "marketing_seo": {
+      "primary": ["Google Analytics 4", "Google Search Console", "Lighthouse / Core Web Vitals"],
+      "alternatives": ["Semrush", "Ahrefs", "PostHog", "Plausible", "Meta Business Suite"]
+    },
+    "automation_workflows": {
+      "primary": ["n8n (Self-hostable)", "GitHub Actions", "Custom Python/Node CLIs"],
+      "alternatives": ["Zapier", "Make", "Temporal", "Vercel Workflows"]
+    },
+    "ai_models_sdks": {
+      "primary": ["Google Gemini API (BYOK)", "OpenRouter (Live Free Model Discovery)", "Ollama (Local GGUF)"],
+      "alternatives": ["OpenAI API", "Anthropic Claude API", "Vercel AI SDK", "LangGraph"]
+    }
+  }
+}

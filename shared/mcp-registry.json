@@ -1,0 +1,27 @@
+{
+  "schema_version": "2.0.0",
+  "system": "UNIVERSAL SPARQ AI",
+  "policy": "MCP is NOT mandatory for every tool. Always choose the most reliable, verified channel available in the active environment: (1) Verified MCP server, (2) Official CLI, (3) Official SDK / REST API, or (4) Verified editor plugin. Never invent MCP servers or tool schemas.",
+  "categories": [
+    { "id": 1, "name": "Filesystem MCP", "use_for": "Safe scoped local file read/write/search", "fallback": "Native IDE file tools / PowerShell / bash" },
+    { "id": 2, "name": "GitHub MCP", "use_for": "Issues, PRs, Actions, releases, repo search", "fallback": "Official `gh` CLI + GitHub REST/GraphQL API" },
+    { "id": 3, "name": "Browser Automation MCP", "use_for": "Live UI inspection, authenticated web flows, visual verification", "fallback": "Built-in Browser subagent / Chrome DevTools" },
+    { "id": 4, "name": "Playwright MCP", "use_for": "Deterministic E2E testing, screenshots, accessibility audits", "fallback": "`npx playwright test` CLI" },
+    { "id": 5, "name": "Context7 MCP", "use_for": "Up-to-date official library/framework documentation lookup", "fallback": "Official docs web search" },
+    { "id": 6, "name": "Database MCP", "use_for": "Schema inspection, read-only queries, EXPLAIN plans", "fallback": "`psql`, `sqlite3`, Prisma/Drizzle CLI" },
+    { "id": 7, "name": "Supabase MCP", "use_for": "Migrations, RLS policies, edge functions, type generation", "fallback": "`supabase` CLI + Management API" },
+    { "id": 8, "name": "Figma MCP", "use_for": "Design tokens, component specs, Code Connect, motion", "fallback": "Figma REST API / exported tokens JSON" },
+    { "id": 9, "name": "Blender Integration (MCP/Bridge)", "use_for": "Loopback 3D scene/asset automation, FBX/glTF export", "fallback": "`blender --background --python script.py` CLI" },
+    { "id": 10, "name": "Unity Integration (MCP/Bridge)", "use_for": "Loopback Unity Editor scene/prefab/material/test automation", "fallback": "Unity batchmode CLI + C# Editor scripts" },
+    { "id": 11, "name": "Unreal Engine Integration", "use_for": "UE5 Python Editor Scripting, asset/level automation", "fallback": "`UnrealEditor-Cmd` + Python/UAT scripts" },
+    { "id": 12, "name": "Sequential Thinking MCP", "use_for": "Structured multi-step architectural reasoning & trade-off decomposition", "fallback": "Explicit written ADR / milestone plan" },
+    { "id": 13, "name": "Memory MCP", "use_for": "Persistent cross-session project decisions & entity memory", "fallback": "Repo-local `docs/project-memory.md` + ADRs" },
+    { "id": 14, "name": "Search & Research MCP", "use_for": "Live web, Reddit, X, HN, and academic literature search", "fallback": "Web search tool + `last30days` + OpenAlex/PubMed/arXiv APIs" },
+    { "id": 15, "name": "Documentation MCP", "use_for": "Official vendor docs (Gemini API, Cloudflare, Vercel, Firebase)", "fallback": "Direct official documentation URLs" },
+    { "id": 16, "name": "Cloudflare MCP", "use_for": "Workers, D1, R2, KV, Durable Objects, DNS, Zero Trust", "fallback": "`cf` CLI / `wrangler` CLI" },
+    { "id": 17, "name": "Vercel MCP", "use_for": "Deployments, env vars, logs, domains, sandboxes", "fallback": "`vercel` CLI" },
+    { "id": 18, "name": "Image Generation Integration", "use_for": "Concept art, textures, UI mockups, brand moodboards", "fallback": "Built-in `image-generator` subagent / Gemini Imagen API" },
+    { "id": 19, "name": "Video Generation Integration", "use_for": "Promo videos, cutscene pre-vis, motion concepts", "fallback": "Gemini Veo API / Remotion / Blender VSE" },
+    { "id": 20, "name": "Analytics & Monitoring MCP", "use_for": "Telemetry, error tracking, Core Web Vitals, usage funnels", "fallback": "GA4 / Search Console / Sentry / PostHog APIs" }
+  ]
+}

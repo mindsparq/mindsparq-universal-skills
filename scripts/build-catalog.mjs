@@ -26,6 +26,33 @@ function walkFiles(dir, filenameLower, maxDepth = 7, depth = 0, out = []) {
 const byId = new Map();
 const hashSeen = new Set();
 
+// 0. Add the 16 UNIVERSAL SPARQ AI Specialized Skill Modules (core-module)
+const coreSkillsDir = path.join(HUB_ROOT, 'skills');
+if (fs.existsSync(coreSkillsDir)) {
+  for (const dir of fs.readdirSync(coreSkillsDir, { withFileTypes: true }).filter(d => d.isDirectory()).sort((a, b) => a.name.localeCompare(b.name))) {
+    const sf = path.join(coreSkillsDir, dir.name, 'SKILL.md');
+    if (!fs.existsSync(sf)) continue;
+    const content = fs.readFileSync(sf, 'utf8').replace(/\r\n/g, '\n').trim();
+    const { meta, body } = parseSkillFrontmatter(content);
+    const id = (meta.name || dir.name).toLowerCase();
+    const desc = (meta.description || body.split('\n').find(l => l.trim() && !l.startsWith('#')) || id).slice(0, 220);
+    const domain = meta.domain || inferDomain(id, desc, body);
+    const hash = crypto.createHash('sha256').update(content).digest('hex').slice(0, 16);
+    hashSeen.add(hash);
+    byId.set(id, {
+      id,
+      name: meta.name || id,
+      domain,
+      description: desc,
+      origin: 'core-module',
+      source_repo: 'universal-sparq-ai',
+      local_path: `skills/${dir.name}/SKILL.md`,
+      hash,
+      tags: [domain, 'universal-sparq-ai', 'core-module']
+    });
+  }
+}
+
 // 1. Add the 12 core unified domain modules as bundled skills
 const modulesDir = path.join(HUB_ROOT, 'modules');
 const moduleDomains = {
@@ -206,7 +233,7 @@ const domains = {};
 for (const s of skills) domains[s.domain] = (domains[s.domain] || 0) + 1;
 
 const catalog = {
-  version: '1.0.0',
+  version: '2.0.0',
   generated_at: new Date().toISOString(),
   source_repos_analyzed: 21,
   raw_skill_files_scanned: rawScanned,

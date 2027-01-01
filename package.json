@@ -1,6 +1,6 @@
 {
   "name": "mindsparq-universal-skills",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "description": "MindSparQ Universal AI Skills OS — One universal self-testing, self-integrating, auto-updating AI skill hub across Antigravity, Claude Code, Cursor, Codex, GitHub Copilot, Gemini CLI, OpenCode, and Windsurf.",
   "type": "module",
   "license": "MIT",

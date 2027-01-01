@@ -1,8 +1,30 @@
-# MindSparQ Universal AI Skills OS
+# UNIVERSAL SPARQ AI — MindSparQ Universal AI Skills OS (v2.0.0)
 
-**One Universal Skill · 4,425+ Deduplicated Specialist Skills · 134 `DESIGN.md` Systems · Auto-Test & Auto-Integrate Gatekeeper · Self-Updating Engine**
+**1 Master Orchestrator · 16 Specialized Domain Modules · 4,585+ Deduplicated Skills · 134 `DESIGN.md` Systems · Ready-to-Paste Gemini Gems Pack · Auto-Test & Auto-Integrate Gatekeeper · Self-Updating Engine**
 
-Synthesized from a complete analysis of **21 curated AI skill, agent, design-system, and game-engine repositories (~2.04 GB, 13,354 raw `SKILL.md` files -> 4,425+ unique deduplicated skills)** into a single, ultra-lightweight, zero-dependency universal skill hub.
+Built on a **3-Layer Architecture** (**Intelligence -> Execution -> Verification**) and **10-Stage Universal Project Lifecycle**, unifying **SAMAY AI COMMANDER**, **SAMAY DESIGN STUDIO**, **SAMAY AAA GAME STUDIO**, **SAMAY SECURITY COMMAND CENTER**, and **SAMAY REVERSE ENGINEERING & APP INTELLIGENCE STUDIO (REA)** alongside **21 curated repositories (13,357 raw `SKILL.md` files -> 4,585+ unique skills)**.
+
+## 16 Specialized Modules (`skills/01..16`)
+| # | Module | Focus |
+|---|--------|-------|
+| 01 | `01-application-engineering` | Web, Mobile, Desktop, SaaS, Offline-First, APIs |
+| 02 | `02-3d-realistic-worlds` | GTA-style open worlds, UE5/Unity 6, terrain, NPC/traffic AI |
+| 03 | `03-2d-game-development` | Godot/Unity 2D, pixel/skeletal art, platformer/RPG/arcade |
+| 04 | `04-3d-sports-aaa-games` | FIFA/EA FC football, cricket, racing, locomotion, team AI |
+| 05 | `05-3d-animation-vfx` | Modeling, rigging, facial/lip-sync, mocap, VFX, cinematics |
+| 06 | `06-ui-ux-product-design` | **SAMAY DESIGN STUDIO** — Apple-inspired UX/UI, `unslop`, 134 `DESIGN.md` |
+| 07 | `07-branding-identity` | Brand strategy, logo systems, guidelines, visual identity |
+| 08 | `08-marketing-growth` | Digital, Technical/Local SEO, Paid Ads, CRO, campaigns |
+| 09 | `09-sales-customer-success` | CRM, sales funnels, B2B/B2C, proposals, retention |
+| 10 | `10-research-intelligence` | Academic (APA 7, SPSS/SmartPLS), market, `last30days`, tech |
+| 11 | `11-business-strategy` | Startup, BMC, financial modeling, operations, franchising |
+| 12 | `12-education-edtech` | Curriculum, Bloom's, LMS, AI Tutor, Abacus/STEM/Robotics, School ERP |
+| 13 | `13-ai-agents-automation` | Multi-agent, RAG, MCP, BYOK Gemini/OpenRouter, n8n |
+| 14 | `14-security-qa` | **SAMAY SECURITY COMMAND CENTER** — OWASP ASVS 5.0, Top 10: 2025, RLS, DevSecOps |
+| 15 | `15-devops-deployment` | CI/CD, Cloudflare, Vercel, Supabase, IaC, monitoring & DR |
+| 16 | `16-reverse-engineering-rea` | **SAMAY REVERSE ENGINEERING STUDIO** — Static/dynamic/behavioral REA & clean-room rebuild |
+
+> Ready-to-paste **Google Gemini Custom Gems** are included in [`gemini-gems/GEMINI-GEMS-PACK.md`](gemini-gems/GEMINI-GEMS-PACK.md).
 
 ## Supported AI IDEs & Harnesses (1-Command Sync)
 - **Google Antigravity** (Plugin + Global Rule + MCP Server)

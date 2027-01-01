@@ -98,4 +98,40 @@ test('MCP server responds to initialize, tools/list, and msq_status', () => {
   assert.ok(lines[2].result.content[0].text.includes('total_indexed_skills'));
 });
 
+test('All 16 UNIVERSAL SPARQ AI Specialized Skill Modules exist, pass 7-point gatekeeper, and load via getSkillContent', () => {
+  const expected = [
+    '01-application-engineering',
+    '02-3d-realistic-worlds',
+    '03-2d-game-development',
+    '04-3d-sports-aaa-games',
+    '05-3d-animation-vfx',
+    '06-ui-ux-product-design',
+    '07-branding-identity',
+    '08-marketing-growth',
+    '09-sales-customer-success',
+    '10-research-intelligence',
+    '11-business-strategy',
+    '12-education-edtech',
+    '13-ai-agents-automation',
+    '14-security-qa',
+    '15-devops-deployment',
+    '16-reverse-engineering-rea'
+  ];
+  for (const id of expected) {
+    const sf = path.join(HUB_ROOT, 'skills', id, 'SKILL.md');
+    assert.ok(fs.existsSync(sf), `Missing module file: ${sf}`);
+    const gate = testCandidateSkill(HUB_ROOT, sf);
+    assert.equal(gate.ok, true, `Module ${id} failed gatekeeper: ${JSON.stringify(gate.checks)}`);
+    const loaded = getSkillContent(HUB_ROOT, id);
+    assert.equal(loaded.found, true, `getSkillContent failed for ${id}`);
+  }
+});
+
+test('Shared Software/Tool Registry and 20-Category MCP Registry are valid JSON', () => {
+  const tools = JSON.parse(fs.readFileSync(path.join(HUB_ROOT, 'shared', 'software-tool-registry.json'), 'utf8'));
+  const mcps = JSON.parse(fs.readFileSync(path.join(HUB_ROOT, 'shared', 'mcp-registry.json'), 'utf8'));
+  assert.ok(Object.keys(tools.domains).length >= 16);
+  assert.equal(mcps.categories.length, 20);
+});
+
 console.log(`\nSummary: ${passed} tests passed.`);
