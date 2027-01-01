@@ -1,0 +1,76 @@
+{
+  "scanned_at": "2027-01-01T14:47:15.267Z",
+  "sources_scanned": 11,
+  "total_pc_files_found": 2329,
+  "already_present": 646,
+  "newly_integrated": 1448,
+  "failed_security_or_quality": 235,
+  "by_source": {
+    "pc:sparq-vault": {
+      "found": 1999,
+      "newly_integrated": 1307,
+      "already_present": 586,
+      "blocked_or_invalid": 106
+    },
+    "pc:sparq-core": {
+      "found": 17,
+      "newly_integrated": 0,
+      "already_present": 0,
+      "blocked_or_invalid": 17
+    },
+    "pc:antigravity-plugins": {
+      "found": 237,
+      "newly_integrated": 137,
+      "already_present": 56,
+      "blocked_or_invalid": 44
+    },
+    "pc:antigravity-skills": {
+      "found": 1,
+      "newly_integrated": 1,
+      "already_present": 0,
+      "blocked_or_invalid": 0
+    },
+    "pc:agents": {
+      "found": 0,
+      "newly_integrated": 0,
+      "already_present": 0,
+      "blocked_or_invalid": 0
+    },
+    "pc:claude": {
+      "found": 17,
+      "newly_integrated": 0,
+      "already_present": 0,
+      "blocked_or_invalid": 17
+    },
+    "pc:cursor": {
+      "found": 17,
+      "newly_integrated": 0,
+      "already_present": 0,
+      "blocked_or_invalid": 17
+    },
+    "pc:codex": {
+      "found": 7,
+      "newly_integrated": 3,
+      "already_present": 4,
+      "blocked_or_invalid": 0
+    },
+    "pc:copilot": {
+      "found": 0,
+      "newly_integrated": 0,
+      "already_present": 0,
+      "blocked_or_invalid": 0
+    },
+    "pc:gemini-cli": {
+      "found": 17,
+      "newly_integrated": 0,
+      "already_present": 0,
+      "blocked_or_invalid": 17
+    },
+    "pc:opencode": {
+      "found": 17,
+      "newly_integrated": 0,
+      "already_present": 0,
+      "blocked_or_invalid": 17
+    }
+  }
+}

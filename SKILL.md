@@ -80,6 +80,7 @@ Load on demand via `skills/<module-id>/SKILL.md`, `msq_get`, or `msq-skills get 
 - **MCP Integration Registry:** `shared/mcp-registry.json` (20 MCP categories + native API/CLI/SDK fallback policy — never invent tools or MCP servers)
 - **10-Stage Universal Lifecycle:** `shared/execution-lifecycle.md` (Stage 0 Discovery -> Stage 9 Maintenance)
 - **15 Mandatory Quality Rules & Checklists:** `shared/quality-security-checklists.md`
+- **Cross-Module & PC Plugin Map:** `shared/cross-integration-map.md` (links all 16 modules with `~/.sparq` and installed PC plugins)
 - **Reusable Templates:** `shared/templates/` (Project Plan, ADR, GDD, Brand Brief, Research Protocol, Release Checklist)
 
 ---
