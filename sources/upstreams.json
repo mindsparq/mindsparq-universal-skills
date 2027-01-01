@@ -1,0 +1,118 @@
+{
+  "schema_version": "1.0.0",
+  "tracked_upstreams": [
+    {
+      "id": "agentic-awesome-skills",
+      "repo": "sickn33/agentic-awesome-skills",
+      "local_folder": "agentic-awesome-skills-main",
+      "category": "mega-skill-library",
+      "track_releases": true
+    },
+    {
+      "id": "agents",
+      "repo": "wshobson/agents",
+      "local_folder": "agents-main",
+      "category": "multi-harness-plugins",
+      "track_releases": true
+    },
+    {
+      "id": "claude-code-best-practice",
+      "repo": "shanraisshan/claude-code-best-practice",
+      "local_folder": "claude-code-best-practice-main",
+      "category": "agentic-engineering",
+      "track_releases": false
+    },
+    {
+      "id": "last30days-skill",
+      "repo": "mvanhorn/last30days-skill",
+      "local_folder": "last30days-skill-main",
+      "category": "live-research",
+      "track_releases": true
+    },
+    {
+      "id": "unslop",
+      "repo": "heydamir/unslop",
+      "local_folder": "unslop-main",
+      "category": "ui-ux-anti-slop",
+      "track_releases": false
+    },
+    {
+      "id": "human-writing",
+      "repo": "KKKKhazix/human-writing",
+      "local_folder": "human-writing-main",
+      "category": "writing-quality",
+      "track_releases": true
+    },
+    {
+      "id": "awesome-design-md",
+      "repo": "VoltAgent/awesome-design-md",
+      "local_folder": "awesome-design-md-main",
+      "category": "design-systems",
+      "track_releases": false
+    },
+    {
+      "id": "awesome-openclaw-skills",
+      "repo": "VoltAgent/awesome-openclaw-skills",
+      "local_folder": "awesome-openclaw-skills-main",
+      "category": "skill-index",
+      "track_releases": false
+    },
+    {
+      "id": "claw3d",
+      "repo": "iamlukethedev/Claw3D",
+      "local_folder": "Claw3D-main",
+      "category": "3d-agent-workspace",
+      "track_releases": true
+    },
+    {
+      "id": "easy-vibe",
+      "repo": "datawhalechina/easy-vibe",
+      "local_folder": "easy-vibe-main",
+      "category": "vibe-coding-curriculum",
+      "track_releases": false
+    },
+    {
+      "id": "hello-agents",
+      "repo": "datawhalechina/hello-agents",
+      "local_folder": "hello-agents-main",
+      "category": "agent-engineering",
+      "track_releases": false
+    },
+    {
+      "id": "happy-llm",
+      "repo": "datawhalechina/happy-llm",
+      "local_folder": "happy-llm-main",
+      "category": "llm-internals",
+      "track_releases": false
+    },
+    {
+      "id": "box3d",
+      "repo": "erincatto/box3d",
+      "local_folder": "box3d-main",
+      "category": "3d-physics-reference",
+      "track_releases": false
+    },
+    {
+      "id": "monogame",
+      "repo": "MonoGame/MonoGame",
+      "local_folder": "MonoGame-develop",
+      "category": "game-engine-reference",
+      "track_releases": true
+    },
+    {
+      "id": "o3de",
+      "repo": "o3de/o3de",
+      "local_folder": "o3de-development",
+      "category": "3d-engine-reference",
+      "track_releases": true
+    }
+  ],
+  "local_custom_sources": [
+    "SAMAY_MASTER_SKILL_OS",
+    "Vibe-Skills-main",
+    "vibecode-pro-max-kit-main",
+    "agent-autoloop-main",
+    "claude-code-skills-main",
+    "GitHub-Copilot-Dev-Days-main"
+  ]
+}

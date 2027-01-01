@@ -1,0 +1,40 @@
+{
+  "name": "mindsparq-universal-skills",
+  "version": "1.0.0",
+  "description": "MindSparQ Universal AI Skills OS — One universal self-testing, self-integrating, auto-updating AI skill hub across Antigravity, Claude Code, Cursor, Codex, GitHub Copilot, Gemini CLI, OpenCode, and Windsurf.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Samay Budhathoki Chhetri (MindSparQ Education & Technology)",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/mindsparq/mindsparq-universal-skills.git"
+  },
+  "bin": {
+    "msq-skills": "./bin/msq-skills.mjs",
+    "msq-skills-mcp": "./bin/msq-mcp.mjs"
+  },
+  "scripts": {
+    "build:catalog": "node scripts/build-catalog.mjs",
+    "test": "node tests/run-tests.mjs",
+    "validate": "node bin/msq-skills.mjs doctor --json",
+    "ingest": "node bin/msq-skills.mjs scan-ides --mode auto-on-pass",
+    "update": "node bin/msq-skills.mjs update",
+    "install:all": "node bin/msq-skills.mjs install --ide all"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "ai-skills",
+    "agent-skills",
+    "universal-skill",
+    "antigravity",
+    "claude-code",
+    "cursor",
+    "codex",
+    "github-copilot",
+    "mcp",
+    "mindsparq",
+    "auto-update"
+  ]
+}

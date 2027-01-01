@@ -1,0 +1,27 @@
+{
+  "name": "samay-master-skill-os",
+  "version": "1.0.0",
+  "author": "Samay Budhathoki Chhetri",
+  "organization": "MindSparQ Education & Technology",
+  "integrated_inspirations": [
+    "mvanhorn/last30days",
+    "mvanhorn/printing-press",
+    "mvanhorn/printing-press-library",
+    "mvanhorn/agentic-titans",
+    "mvanhorn/Agent-Tincan",
+    "mvanhorn/agentcookie",
+    "Unity / Godot 4 / Blender Cinematic 2D-3D Pipeline",
+    "SAMAY Vibe Coding, App, Web, Business & Marketing OS"
+  ],
+  "modules": [
+    "modules/01_research_last30days.md",
+    "modules/02_printing_press_cli_os.md",
+    "modules/03_agentic_titans_sync.md",
+    "modules/04_cinematic_game_dev.md",
+    "modules/05_vibe_coding_app_web.md",
+    "modules/06_business_marketing_os.md"
+  ],
+  "templates": [
+    "templates/printing_press_cli.py"
+  ]
+}

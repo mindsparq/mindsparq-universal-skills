@@ -1,0 +1,41 @@
+name: Weekly Auto-Upgrade & Upstream Sync
+
+on:
+  schedule:
+    - cron: '0 3 * * 0' # Every Sunday at 03:00 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  auto-upgrade:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Sync & Check Tracked Upstream Skill Repositories
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: node scripts/upstream-sync.mjs
+
+      - name: Verify All Tests Pass Before Auto-Committing
+        run: npm test
+
+      - name: Commit & Push Auto-Upgrade Changes
+        run: |
+          git config user.name "mindsparq-bot"
+          git config user.email "bot@mindsparq.local"
+          if [ -n "$(git status --porcelain)" ]; then
+            git add package.json CHANGELOG.md registry/upstreams-state.json
+            git commit -m "chore(auto-upgrade): sync upstream skill repositories and bump version"
+            git push origin HEAD:main
+          else
+            echo "No upstream changes detected."
+          fi

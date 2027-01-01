@@ -1,0 +1,26 @@
+{
+  "version": "1.0.0",
+  "repo_url": "https://github.com/mindsparq/mindsparq-universal-skills.git",
+  "branch": "main",
+  "ingest_mode": "auto-on-pass",
+  "auto_sync_ides_on_ingest": true,
+  "auto_push_on_ingest": false,
+  "auto_update_interval_hours": 12,
+  "ide_targets": [
+    "antigravity",
+    "universal",
+    "claude",
+    "cursor",
+    "codex",
+    "copilot",
+    "gemini",
+    "opencode",
+    "windsurf"
+  ],
+  "security": {
+    "block_secrets": true,
+    "block_prompt_injection": true,
+    "block_destructive_shell": true,
+    "max_skill_bytes": 524288
+  }
+}
